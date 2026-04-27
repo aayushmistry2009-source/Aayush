@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sorry ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  text-align:center;
+  color:white;
+}
+.container {
+  margin-top: 30%;
+}
+button {
+  padding: 15px 25px;
+  font-size: 18px;
+  border:none;
+  border-radius: 10px;
+  margin:10px;
+}
+.yes { background: #28a745; color:white; }
+.no { background: #dc3545; color:white; position:absolute; }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h1>I’m really sorry 😔</h1>
+  <p>Please forgive me ❤️</p>
+
+  <button class="yes" onclick="love()">Forgive me 🥺</button>
+  <button class="no" onmouseover="move()">No 😤</button>
+</div>
+
+<script>
+function love() {
+  alert("Yayyy 😍 Thank you ❤️");
+}
+
+function move() {
+  let btn = document.querySelector(".no");
+  btn.style.top = Math.random()*80 + "%";
+  btn.style.left = Math.random()*80 + "%";
+}
+</script>
+
+</body>
+</html>
